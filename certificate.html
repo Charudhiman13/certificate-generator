@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>View Certificate</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Buttons -->
+  <div class="top-buttons">
+    <button class="download-btn" onclick="downloadCertificate()">⬇ Download Certificate</button>
+    <button class="home-btn" onclick="window.location.href='index.html'">🏠 Home</button>
+  </div>
+
+  <!-- Certificate -->
+  <div id="certificate" class="certificate">
+    <div class="cert-content">
+      <h1>Certificate of Appreciation</h1>
+      <p>This certificate is proudly presented to</p>
+<h2 id="certName">[Name]</h2>
+<p>for successfully completing the course</p>
+<h3 id="certCourse">[Course]</h3>
+<p>with outstanding dedication, perseverance, and excellence in learning.</p>
+<p>This achievement reflects a strong commitment to skill development and continuous growth.</p>
+<p>We acknowledge the effort, hard work, and knowledge demonstrated throughout the course.</p>
+<p>May this accomplishment inspire continued success in all future endeavors.</p>
+<p>Date: <span id="certDate">[Date]</span></p>
+<p>Certificate ID: <span id="certId">[ID]</span></p>
+
+
+      <div id="qrcode"></div>
+    </div>
+  </div>
+
+  <!-- External Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <!-- Page Script -->
+  <script src="certificate.js"></script>
+  <script src="particles.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+/* ====== General Body ====== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  background-color: #0a0f25; /* Darkest blue background for page */
+  margin: 0;
+  padding: 20px;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 0.5s ease;
+}
+
+/* ====== Form Page ====== */
+.form-container {
+  background: rgba(255, 255, 255, 0.12); /* Glass effect */
+  color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5), 0 0 15px rgba(255,255,255,0.05);
+  text-align: left;
+  width: 100%;
+  max-width: 400px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.6), 0 0 25px rgba(255,255,255,0.1);
+}
+
+/* ====== Headings ====== */
+.form-container h1 {
+  text-align: center;
+  margin-bottom: 5px;
+  text-shadow: 0 0 6px rgba(0,0,0,0.3);
+}
+.tagline {
+  text-align: center;
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 15px;
+  transition: color 0.3s ease;
+}
+.tagline:hover { color: #fff; }
+
+/* ====== Labels and Inputs ====== */
+.form-container label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #eee;
+}
+.form-container input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  box-sizing: border-box;
+  background: rgba(255,255,255,0.05);
+  color: #fff;
+  transition: box-shadow 0.3s ease, transform 0.2s ease, border-color 0.3s ease;
+}
+.form-container input:hover {
+  box-shadow: 0 0 8px rgba(102,126,234,0.7);
+  transform: translateY(-2px);
+  border-color: #667eea;
+}
+.form-container input:focus {
+  box-shadow: 0 0 12px rgba(102,126,234,0.9);
+  border-color: #764ba2;
+  transform: scale(1.02);
+}
+
+/* ====== Buttons ====== */
+button {
+  margin: 10px 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s, box-shadow 0.3s;
+}
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 12px rgba(255,255,255,0.5), 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* ====== Specific Buttons ====== */
+.generate-btn {
+  background: #28a745;
+  color: #fff;
+  width: 100%;
+  box-shadow: 0 0 8px rgba(40,167,69,0.7);
+}
+.generate-btn:hover {
+  background: #218838;
+  box-shadow: 0 0 15px rgba(40,167,69,1);
+}
+
+.btn-group {
+  text-align: center;
+}
+.btn-group button {
+  background: #007bff;
+  color: white;
+  box-shadow: 0 0 8px rgba(0,123,255,0.7);
+}
+.btn-group button:hover {
+  background: #0056b3;
+  box-shadow: 0 0 15px rgba(0,123,255,1);
+}
+
+/* ====== Notification ====== */
+#notification {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 15px;
+  color: #00ffae;
+  animation: fadeIn 0.8s;
+  text-shadow: 0 0 6px rgba(0,255,174,0.7);
+}
+
+/* ====== Certificate Styling ====== */
+.certificate {
+  width: 90%;
+  max-width: 900px;
+  aspect-ratio: 4 / 3;
+  margin: 40px auto;
+  background: url("certificate.jpg") no-repeat center center;
+  background-size: cover;
+  border: 2px solid #333;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5), 0 0 15px rgba(255,255,255,0.1);
+  padding: 5%;
+  box-sizing: border-box;
+  animation: fadeInUp 1s ease-out;
+}
+
+.cert-content {
+  position: relative;
+  top: 5%;
+  color: #000000; /* Black text for visibility on light certificate template */
+}
+
+.cert-content h1 {
+  font-size: clamp(20px, 4vw, 32px);
+  margin-bottom: 10px;
+  color: #000000;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+.cert-content h2 {
+  font-size: clamp(18px, 3.5vw, 28px);
+  margin: 15px 0;
+  color: #111111;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+.cert-content p {
+  font-size: clamp(14px, 2vw, 18px);
+  margin: 8px 0;
+  color: #222222;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+/* QR Code */
+#qrcode { margin-top: 15px; }
+
+/* Certificate Page Buttons (Top of Page) */
+.top-buttons {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+.top-buttons button {
+  background: #e67e22;
+  color: white;
+  margin: 0 10px;
+  box-shadow: 0 0 8px rgba(230,126,34,0.7);
+  transition: box-shadow 0.3s, transform 0.2s;
+}
+.top-buttons button:hover {
+  background: #ca6213;
+  box-shadow: 0 0 15px rgba(230,126,34,1);
+  transform: scale(1.05);
+}
+
+.home-btn {
+  background: #3498db !important;
+}
+.home-btn:hover {
+  background: #217dbb !important;
+  box-shadow: 0 0 15px rgba(52,152,219,0.8);
+}
+
+/* Hidden utility */
+.hidden { display: none; }
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
